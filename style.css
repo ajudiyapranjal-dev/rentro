@@ -1,0 +1,434 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fffbe6; /* Light yellow background */
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.center h1 {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ffc107; /* Yellow underline */
+    color: #212121;
+    font-weight: bold;
+}
+
+.form {
+    padding-bottom: 15px;
+    margin: 0 20px;
+    text-align: center;
+}
+
+.textfield {
+    width: 100%;
+    height: 50px;
+    font-size: 18px;
+    border: 2px solid #ffcc00; /* Taxi Yellow */
+    border-radius: 5px;
+    box-sizing: border-box;
+    padding-left: 10px;
+    margin: 7px 0;
+    background-color: #fffef5;
+}
+
+.btn {
+    width: 100%;
+    height: 50px;
+    background-color: #1e88e5; /* Blue button */
+    border-radius: 5px;
+    font-size: 20px;
+    margin: 10px 0;
+    color: #ffffff;
+    border: 0;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1565c0; /* Darker blue on hover */
+}
+
+
+.forgetpass {
+    font-size: 15px;
+    padding: 4px 0;
+    margin: 3px;
+    color: #555555;
+}
+
+.link {
+    text-decoration: none;
+    color: #f9a825; /* Yellow link */
+    font-weight: 500;
+}
+
+@media(max-width: 470px) {
+    .center {
+        width: 90%;
+    }
+}
+
+/* Navbar Layout */
+/* style.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.uber-navbar {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  font-size: 15px;
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Logo */
+
+.logo {
+  height: 50px;  
+  width: auto;
+ 
+}
+
+/* Links */
+.uber-navbar a {
+  color: #fff;  
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.uber-navbar a:hover {
+  color: #1fbad6;
+}
+
+/* Dropdown */
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: #333;
+  padding: 10px 10px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+/* Show dropdown on hover or when focused */
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+  display: block;
+}
+
+
+/* Sign up button */
+.signup-btn {
+  background-color: #ffffff;
+  color: #235b84 !important;  /* Force the text color */
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.signup-btn:hover {
+  background-color: #fdfdfd;
+}
+.contact-link {
+  color: white;
+  text-decoration: none;
+}
+
+
+
+/*home page*/
+/* General Page */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+}
+
+/* Background with image + overlay */
+.background {
+  background-image: url('cars.jpg'); /* Replace with your background */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+.background::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.55); /* darker overlay */
+  z-index: 0;
+}
+/*button*/
+ .tab-selector {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+    .tab-selector a {
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 6px;
+        background: skyblue;
+        color: white;
+        font-weight: bold;
+    }
+    .tab-selector a.active {
+        background: #0284c7;
+    }
+    .booking-form {
+        max-width: 600px;
+        margin: auto;
+        padding: 20px;
+        background: #f9f9f9;
+        border-radius: 10px;
+    }
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+    .form-group {
+        display: flex;
+        flex-direction: column;
+    }
+    .explore-btn {
+        background: #0284c7;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-top: 15px;
+        width: 100%;
+    }
+/* Booking Form Container */
+.form-container {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  padding: 40px 35px;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Headline */
+.headline {
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #222;
+  text-align: center;
+}
+
+/* Tab Buttons */
+
+     .tab-selector {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .tab-selector form button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      background: skyblue;
+      color: black;
+      cursor: pointer;
+    }
+    .booking-form {
+      max-width: 500px;
+      margin: auto;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .form-group { margin-bottom: 15px; }
+    label { display:block; margin-bottom: 5px; }
+    input { width:100%; padding:8px; }
+
+
+
+/* Booking Form Layout */
+.booking-form {
+  margin-top: 15px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  text-align: left;
+  position: relative;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"] {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border: 1px solid #00aaff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0,170,255,0.3);
+}
+
+/* Autocomplete Dropdown */
+.autocomplete-items {
+  position: absolute;
+  background: white;
+  border: 1px solid #d4d4d4;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 99;
+  width: 100%;
+  border-radius: 0 0 6px 6px;
+}
+
+.autocomplete-items div {
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.autocomplete-items div:hover {
+  background-color: #f1faff;
+}
+
+/* Submit Button */
+.btn-wrapper {
+  margin-top: 25px;
+}
+
+.explore-btn {
+  background: #ff6600;
+  color: white;
+  font-size: 18px;
+  padding: 14px 45px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(255,102,0,0.4);
+}
+
+.explore-btn:hover {
+  background-color: #e65c00;
+  transform: translateY(-2px);
+}
+.arrow-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 25px 10px 0 10px; /* spacing between inputs */
+  color: skyblue; /* set arrow color */
+}
+.autocomplete-items {
+  border: 1px solid #d4d4d4;
+  border-top: none;
+  max-height: 150px;
+  overflow-y: auto;
+  position: absolute;
+  background-color: #fff;
+  z-index: 99;
+  width: 100%;
+}
+
+.autocomplete-items div {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.autocomplete-items div:hover {
+  background-color: #e9e9e9;
+}
+
+
+/* Animation */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+
+
+
+
+
